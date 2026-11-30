@@ -21,21 +21,21 @@ def make_prediction(model,input_data):
 #Step 3:Run a sample prediction when executed directly
 if __name__=="__main__":
    model=load_model()
-   model=load_breast_cancer()
+   data=load_breast_cancer()
    feature_names=data.feature_names
    sample_input=dict(zip(feature_names,data.data[0]))
 #Modify a few values for demonstraion
-sample_input["mean radius"]=15.0
-sample_input["mean texture"]=18.0
-sample_input["mean perimeter"]=100.0
-input_df=pd.DataFrame(
-   [sample_input],
-   columns=feature_names
-)
-output=make_prediction(model,input_df)
-print("Model loaded successfully!")
-print("\nPrediction:", output["prediction"])
-print("\nPrediciton probabilities:")
-print("Malignant",output["probabilities"]["malignant"])
-print("Benign",output["probabilities"]["benign"])
+   sample_input["mean radius"]=15.0
+   sample_input["mean texture"]=18.0
+   sample_input["mean perimeter"]=100.0
+   input_df=pd.DataFrame(
+     [sample_input],
+     columns=feature_names
+   )
+   output=make_prediction(model,input_df)
+   print("Model loaded successfully!")
+   print("\nPrediction:", output["prediction"])
+   print("\nPrediciton probabilities:")
+   print("Malignant",output["probabilities"]["malignant"])
+   print("Benign",output["probabilities"]["benign"])
   
