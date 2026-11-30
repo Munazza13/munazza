@@ -3,14 +3,14 @@ import joblib
 import pandas as pd
 from sklearn.datasets import load_breast_cancer
 #step 1: Load the saved model
-def loadd_model(model_path="best_model.joblib"):
+def load_model(model_path="best_model.joblib"):
   model=joblib.load(model_path)
   return model 
 #Step 2: Create a resuable prediction function
 def make_prediction(model,input_data)
  prediction=model.predict(input_data)
- probabilities=mode.predict_proba(input_data)
- result="Maligant" if prediction[0]==0 else "benign"
+ probabilities=model.predict_proba(input_data)
+ result="Malignant" if prediction[0]==0 else "Benign"
  return{
   "prediction":result,
   "probabilities":{
@@ -20,6 +20,7 @@ def make_prediction(model,input_data)
  }
 #Step 3:Run a sample prediction when executed directly
 if __name__=="__main__":
+   model=load_model()
    model=load_breast_cancer()
    feature_names=data.feature_names
    sample_input=dict(zip(feature_names,data.data[0]))
@@ -34,7 +35,7 @@ input_df=pd.DataFrame(
 output=make_prediction(model,input_df)
 print("Model loaded successfully!")
 print("\nPrediction:", output["prediction"])
-orint("\nPrediciton probabilities:")
+print("\nPrediciton probabilities:")
 print("Malignant:",output["probabilities"]["malignant"])
-print("Benign:",output[probabilities"]["benign"])
+print("Benign:",output["probabilities"]["benign"])
   
