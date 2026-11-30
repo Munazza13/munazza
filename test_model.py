@@ -17,7 +17,7 @@ def sample_data():
   data=load_breast_cancer()
   X=pd.DataFrame()
   data.data,
-   columns=data.feature_names
+  columns=data.feature_names
 )
 return X.iloc[:5]
 #TEST 1:Check whether model loads successfully
