@@ -153,7 +153,7 @@ print(
 print("\nConfusion Matrix:")
 print(confusion_matrix(y_test,y_pred))
   #STEP 10:Save the best model
-joblib.sump(best_model,"best_model.joblib")
+joblib.dump(best_model,"best_model.joblib")
 print("\nBest model saved successfully!")
 print("Model:",best_model_name)
       
