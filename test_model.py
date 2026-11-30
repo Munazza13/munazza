@@ -15,7 +15,7 @@ def model():
 @pytest.fixture
 def sample_data():
   data=load_breast_cancer()
-  X=pd.DataFrame()
+  X=pd.DataFrame(
   data.data,
   columns=data.feature_names
 )
