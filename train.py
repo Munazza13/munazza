@@ -110,7 +110,7 @@ for model_name,model in models.items():
   best_models[model_name]=grid_search.best_estimator_
   results.append({
     "Model":model_name,
-    "Best Parameters":grid_search.best_params_
+    "Best Parameters":grid_search.best_params_,"Best F1 Score:":grid_search.best_score_
   })
 print("Best F1 Score:",round(grid_search.best_score_,4))
 print("Best Parameters:",grid_search.best_params_)
