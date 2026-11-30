@@ -18,7 +18,7 @@ def sample_data():
   X=pd.DataFrame(
   data.data,
   columns=data.feature_names
-)
+  )
   return X.iloc[:5]
 #TEST 1:Check whether model loads successfully
 def test_model_load(model):
