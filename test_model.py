@@ -33,11 +33,11 @@ def test_prediction_shape(model,sample_data):
   assert len(predictions)==len(sample_data)
 #TEST 4: Check valid prediction labels
 def test_prediction_values(model,sample_data):
- prediction=model.predict(sample_data)
+ predictions=model.predict(sample_data)
  assert set(predictions).issubset({0,1})
 #Test 5:Check prediction probabilities
 def test_prediction_probabilities(model,sample_data):
-  prediction=model.predict(sample_data)
+  probabilities=model.predict_proba(sample_data)
   assert probabilities.shape==(5,2)
   assert np.all(probabilites>=0)
   assert np.all(probabilities<=1)
@@ -51,7 +51,7 @@ def test_model_pipeline(model):
 def test_make_prediction(model,sample_data):
   output=make_prediction(model,sample_data)
   assert "prediction" in output
-  assert output["prediction"] in {"Maligant","Benign"}
+  assert output["prediction"] in {"Malignant","Benign"}
 #TEST 8: Check probabilities rerurned by prediction function
 def test_make_prediction_probabilities(model,sample_data):
   output=make_prediction(model,sample_data)
