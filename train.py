@@ -95,12 +95,12 @@ for model_name,model in models.items():
   print("\n"+"="*60)
   print("Running:",model_name)
   print("="*60)
-  pripeline=Pipeline([
+  pipeline=Pipeline([
     ("scaler",StandardScaler()),
     ("model",model)
   ])
   grid_search=GridSearchCV(
-    estimator=Pipeline,
+    estimator=pipeline,
     param_grid=param_grids[model_name],
     scoring="f1",
     cv=5,
