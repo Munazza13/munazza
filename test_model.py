@@ -36,7 +36,7 @@ def test_prediction_values(model,sample_data):
  prediction=model.predict(sample_data)
  assert set(predictions).issubset({0,1})
 #Test 5:Check prediction probabilities
-def test_prediction_probabilities(model.sample_data):
+def test_prediction_probabilities(model,sample_data):
   prediction=model.predict(sample_data)
   assert probabilities.shape==(5,2)
   assert np.all(probabilites>=0)
