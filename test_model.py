@@ -16,7 +16,7 @@ def model():
 def sample_data():
   data=load_breast_cancer()
   X=pd.DataFrame()
-   data.data,
+  data.data,
    columns=data.feature_names
 )
 return X.iloc[:5]
