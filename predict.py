@@ -36,6 +36,6 @@ output=make_prediction(model,input_df)
 print("Model loaded successfully!")
 print("\nPrediction:", output["prediction"])
 print("\nPrediciton probabilities:")
-print("Malignant:",output["probabilities"]["malignant"])
-print("Benign:",output["probabilities"]["benign"])
+print("Malignant",output["probabilities"]["malignant"])
+print("Benign",output["probabilities"]["benign"])
   
