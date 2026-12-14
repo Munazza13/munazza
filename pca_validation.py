@@ -9,7 +9,7 @@ from sklearn.decomposition import PCA
 
 print("DATA VALIDATION AND DIMENSIONALITY REDUCTION")
 print("-"*50)
-file_path=r"C:\MUNAZZA\input_data.csv"
+file_path=r"input_data.csv"
 try:
    df=pd.read_csv(file_path)
    print("\n Dataset loaded successfully!")
@@ -108,6 +108,6 @@ print(reduced_df.head())
 #STEP 8: SAVE THE OUTPUT
 #--------------------------
 
-reduced_df.to_csv(r"C:\MUNAZZA\pca_output.csv",index=False)
+reduced_df.to_csv(r"pca_output.csv",index=False)
 print("\n Transformed dataset saves as pca_output.csv")
 print("\nPROGRAM EXECUTED SUCCESSFULLY!")
