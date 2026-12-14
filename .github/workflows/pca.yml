@@ -1,5 +1,5 @@
 name: Run PCA Experiment
-on:
+on: 
  push:
  workflow_dispatch:
 jobs:
