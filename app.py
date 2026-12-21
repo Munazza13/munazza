@@ -24,4 +24,10 @@ def predict_flower(data:irisInput):
 prediction=model.predict(input_data)[0]
 probabilities=model.predict_proba(input_data([0]
 return{
-      "prediction=model.predict(om
+      "prediction":flower_names[int(prediction)],
+      "class_number":int(prediction),
+      "confidence":round(float(max(probabilities)),4)
+}
+app.get("/")
+def fome():
+    return{"message":"iris API is running"}
